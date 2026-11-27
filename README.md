@@ -1,3 +1,3 @@
 # RobinsKarani.github.io
 
-This is the repository for my personal website.
+Personal website of Robinson Karani Thiaine: [robinskarani.github.io](https://robinskarani.github.io/)

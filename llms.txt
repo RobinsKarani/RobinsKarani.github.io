@@ -1,0 +1,32 @@
+# Robinson Karani Thiaine
+
+> Building intelligent systems for professionals. Founder at Verantu Labs.
+
+Robinson Karani Thiaine is a software engineer, systems builder, and the founder of Verantu Labs, specializing in intelligent systems, local-first architectures, and professional tooling.
+
+## Core Identity & Role
+
+- Name: Robinson Karani Thiaine
+- Role: Founder at Verantu Labs, software engineer, systems builder
+- Organization: Verantu Labs (https://verantulabs.com)
+- Personal Site: https://robinskarani.github.io/
+
+## Active Projects
+
+- [Solon](https://verantulabs.com): Commercial flagship at Verantu Labs. A local-first AI workspace for legal professionals.
+- [Kenyalaw MCP](https://github.com/RobinsKarani): Open source Model Context Protocol (MCP) server for Kenya Law at kenyalaw.org.
+
+## Core Expertise
+
+- Model Context Protocol (MCP)
+- Intelligent Systems
+- Local-First Architecture
+- Rust
+- TypeScript
+- Legal Tech
+
+## Verified Profiles
+
+- [GitHub](https://github.com/RobinsKarani): Source code, open-source projects, and technical implementations.
+- [X / Twitter](https://x.com/robins_thiaine): Technical updates and commentary on systems engineering and AI.
+- [LinkedIn](https://www.linkedin.com/in/robinsonkarani/): Professional history and enterprise background.
